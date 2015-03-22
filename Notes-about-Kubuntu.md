@@ -13,3 +13,4 @@
 - Execute the following command to create the simlink: 
  - `$ sudo ls -n /opt/SublimeText2/sublime_text /usr/bin/subl`
 - Then now you can call "subl" from anywhere
+- To remove a symlink: `$ rm subl`
