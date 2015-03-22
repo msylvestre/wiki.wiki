@@ -5,6 +5,7 @@
 - Create a shortcut for desktop:
  - `$ sudo subl /usr/share/applications/sublime.desktop`
  - Put the [[following content]] in it
+- Mark a file a executable: `chmod a+x chromedriver`
 
 ### How to create a symlink for a new app?
 - Pre-requisite: Sublime is in /opt/SublimeText
