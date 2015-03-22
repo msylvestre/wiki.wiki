@@ -5,7 +5,7 @@
 
 ### How to create a symlink for a new app?
 - Pre-requisite: Sublime is in /opt/SublimeText
--- Or move it with -- `$ sudo mv SublimeText2 /opt/`
+ - Or move it with `$ sudo mv SublimeText2 /opt/`
 - The executable is "sublime_text"
 - Execute the following command to create the simlink: 
  - `$ sudo ls -n /opt/SublimeText2/sublime_text /usr/bin/subl`
