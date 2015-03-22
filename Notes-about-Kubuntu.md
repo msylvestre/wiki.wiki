@@ -2,6 +2,9 @@
 - Install the app folder in /opt
 - Manually download an app with `wget` Example below is Sublime 3
  - `$ wget http://c758482.r82.cf2.rackcdn.com/sublime-text_build-3047_i386.deb`
+- Create a shortcut for desktop:
+ - `$ sudo subl /usr/share/applications/sublime.desktop`
+ - Put the [[following content]] in it
 
 ### How to create a symlink for a new app?
 - Pre-requisite: Sublime is in /opt/SublimeText
