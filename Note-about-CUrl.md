@@ -7,3 +7,9 @@ There's difference between executing a curl command on windows and on Linux.
 ```
 curl -X POST https://push.geckoboard.com/v1/send/123widget-key456 -d "{\"api_key\":\"123apikey456\",\"data\":{\"item\":10,\"min\":{\"value\":0},\"max\":{\"value\":30}}}" -H "Content-Type:application/json"
 ```
+
+**Linux**
+- Here's the same command using the single-quote to avoid the escaping all the double-quote
+```
+curl
+```
