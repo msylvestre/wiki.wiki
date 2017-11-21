@@ -46,3 +46,4 @@
 
 [Docker CE Installation Instruction](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#uninstall-old-versions)
 
+[Chain Installation Instruction](https://chain.com/docs/1.2/core/get-started/install)
