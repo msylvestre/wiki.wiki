@@ -15,7 +15,7 @@
         linux-image-extra-$(uname -r) \
         linux-image-extra-virtual
 
-* Note: You may get a message of broken package (on linux Mint at least), so install the following package first : `sudo apt-get install linux-image-generic`
+* **Note**: You may get a message of broken package (on linux Mint at least), so install the following package first : `sudo apt-get install linux-image-generic`
 
 3- Install packages to allow apt to use a repository over HTTPS:
 
@@ -32,12 +32,15 @@
 
     $ sudo add-apt-repository \
         "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-        $(lsb_release -cs) \
+        xenial \
         stable"
 
     $ sudo apt-get update
 
     $ sudo apt-get install docker-ce
+
+* **Note** : $(lsb_release -cs) return the distribution of your linux.  Linux mint 18.1 will return "serena" but it's not found on docker server.  Replace $(lsb_release -cs) by "xenial" which is Ubuntu 16.04.
+
 
 ## Reference
 
