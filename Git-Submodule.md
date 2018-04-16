@@ -1,5 +1,4 @@
 ## GIT Help
-***
 
 ### In case a submodule has been added in a branch
 ```
