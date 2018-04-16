@@ -1,3 +1,3 @@
-# Welcome to the wiki wiki!
+# Welcome to My Geek Wiki!
 
-[[Notes about Kubuntu]]
+Where I store notes about nothing and everything related to software dev !
