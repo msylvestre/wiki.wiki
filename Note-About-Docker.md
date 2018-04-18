@@ -54,3 +54,40 @@ docker run -d --network peatio-net --name trading-ui peatio-trading-ui
 docker run -d --network peatio-net -p 80:80 --name ngserver ngtest
 docker network connect bridge
 ```
+
+## Docker Custom Command
+
+#### excontainer
+```
+container=$1
+
+if [ -z "$container" ]; then
+   echo "You need to specify a container name from that list :"
+   echo ""
+   lscontainer
+
+else
+   sudo docker exec -it $container bash
+
+fi
+```
+
+#### lscontainers
+```   
+sudo docker container list -a
+```
+
+#### lsimages
+```
+sudo docker images
+```
+
+#### rmimages
+```
+sudo docker rmi $(sudo docker images -a -q) -f
+```
+
+#### rmcontainers
+```
+sudo docker container rm $(sudo docker container list -a -q) -f
+```
