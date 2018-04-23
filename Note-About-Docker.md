@@ -1,5 +1,20 @@
 ## DOCKER HELP
 
+### Make docker to run outside sudo
+
+1. Create the docker group.
+```
+$ sudo groupadd docker
+```
+
+2. Add your user to the docker group.
+```
+$ sudo usermod -aG docker $USER
+```
+
+3. Log out and log back in so that your group membership is re-evaluated.
+
+
 ### Create and run a container from a specified image (ie: nginx in this case)
 ```
 -d = detach 
@@ -54,7 +69,6 @@ docker run -d --network peatio-net --name trading-ui peatio-trading-ui
 docker run -d --network peatio-net -p 80:80 --name ngserver ngtest
 docker network connect bridge
 ```
-
 ## Docker Custom Command
 
 #### excontainer
