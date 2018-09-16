@@ -59,6 +59,13 @@ docker build -t peatio-trading-ui --build-arg RAILS_ENV=development .
 docker build -t peatio --build-arg RAILS_ENV=development .
 ```
 
+### Info about running containers
+```
+docker ps <-- List the active container w/ exposed port
+docker inspect --format='{{.NetworkSettings.IPAddress}}' <containerId> <--- List the IP of the container
+
+```
+
 
 ### Networking
 ```
